@@ -1,0 +1,393 @@
+{
+  "all": {
+    "n": 394,
+    "rrs_head_lrp": {
+      "mean": 0.8742309212684631,
+      "sd": 0.051034558564424515,
+      "median": 0.881316065788269
+    },
+    "rrs_head_gradcam": {
+      "mean": 0.7381172776222229,
+      "sd": 0.13065093755722046,
+      "median": 0.7255419492721558
+    },
+    "head_area_frac": {
+      "mean": 0.6693295943456696,
+      "sd": 0.10008870767205245,
+      "median": 0.6390405771683674
+    },
+    "concentration_lrp": {
+      "mean": 1.328860084243651,
+      "sd": 0.17017312064003615,
+      "median": 1.3476454710401768
+    },
+    "concentration_gradcam": {
+      "mean": 1.1077142651418839,
+      "sd": 0.15647508010441707,
+      "median": 1.0863270904834967
+    },
+    "spearman_lrp_gradcam": {
+      "mean": 0.3873230605083309,
+      "sd": 0.1715175736875427,
+      "median": 0.3979517047607206
+    },
+    "iou_top10_lrp_gradcam": {
+      "mean": 0.205810994391447,
+      "sd": 0.13642542667539545,
+      "median": 0.17647058823529413
+    },
+    "lrp_conservation_ratio": {
+      "mean": 0.13312919821292046,
+      "sd": 0.040794303943658086,
+      "median": 0.13072485385119098
+    },
+    "lrp_frac_positive": {
+      "mean": 0.7818416556731094,
+      "sd": 0.11731291650919039,
+      "median": 0.7865945994853973
+    },
+    "gradcam_frac_negative_cells": {
+      "mean": 0.21744534856200143,
+      "sd": 0.1274902168040821,
+      "median": 0.19897958636283875
+    },
+    "del_auc_LRP": {
+      "mean": 0.28916868114468763,
+      "sd": 0.26998699041981766,
+      "median": 0.16196292353382963
+    },
+    "del_auc_Grad-CAM": {
+      "mean": 0.28440701893077447,
+      "sd": 0.2343543134341405,
+      "median": 0.2050496116280556
+    },
+    "del_auc_Random": {
+      "mean": 0.37516883002107804,
+      "sd": 0.35568706211003887,
+      "median": 0.17495681164831584
+    },
+    "ins_auc_LRP": {
+      "mean": 0.6591937424895171,
+      "sd": 0.29811304514835607,
+      "median": 0.803214175968754
+    },
+    "ins_auc_Grad-CAM": {
+      "mean": 0.7599954839384998,
+      "sd": 0.2160222145245826,
+      "median": 0.8561708902445984
+    },
+    "ins_auc_Random": {
+      "mean": 0.37446498416789,
+      "sd": 0.3600261781136714,
+      "median": 0.16828574259165996
+    },
+    "concentration_lrp_ratio_of_means": 1.306129190541923,
+    "concentration_gradcam_ratio_of_means": 1.1027710172352374
+  },
+  "correct": {
+    "n": 251,
+    "rrs_head_lrp": {
+      "mean": 0.8779728412628174,
+      "sd": 0.04732365906238556,
+      "median": 0.8851132988929749
+    },
+    "rrs_head_gradcam": {
+      "mean": 0.7544300556182861,
+      "sd": 0.12858861684799194,
+      "median": 0.7296229004859924
+    },
+    "head_area_frac": {
+      "mean": 0.6729863073217336,
+      "sd": 0.10150414578665182,
+      "median": 0.6385124362244898
+    },
+    "concentration_lrp": {
+      "mean": 1.3275681570574456,
+      "sd": 0.16739714053563284,
+      "median": 1.347004778639266
+    },
+    "concentration_gradcam": {
+      "mean": 1.1257468620549502,
+      "sd": 0.1394957142156444,
+      "median": 1.1147592384101428
+    },
+    "spearman_lrp_gradcam": {
+      "mean": 0.3775766824999108,
+      "sd": 0.18099653000434984,
+      "median": 0.39373960788529255
+    },
+    "iou_top10_lrp_gradcam": {
+      "mean": 0.21271045717579265,
+      "sd": 0.1429320056432363,
+      "median": 0.17647058823529413
+    },
+    "lrp_conservation_ratio": {
+      "mean": 0.13899895477133176,
+      "sd": 0.03492311220371334,
+      "median": 0.13490754376689024
+    },
+    "lrp_frac_positive": {
+      "mean": 0.815798126843821,
+      "sd": 0.10538310139997346,
+      "median": 0.8291138410568237
+    },
+    "gradcam_frac_negative_cells": {
+      "mean": 0.21036262633241862,
+      "sd": 0.13312810816128826,
+      "median": 0.18877550959587097
+    },
+    "del_auc_LRP": {
+      "mean": 0.27242876633668583,
+      "sd": 0.2791055679040873,
+      "median": 0.12570318051290755
+    },
+    "del_auc_Grad-CAM": {
+      "mean": 0.2685858216128181,
+      "sd": 0.2392793664408269,
+      "median": 0.18227621957621706
+    },
+    "del_auc_Random": {
+      "mean": 0.33987730361991003,
+      "sd": 0.3460571203452848,
+      "median": 0.14788580303483825
+    },
+    "ins_auc_LRP": {
+      "mean": 0.6382423128295392,
+      "sd": 0.2987187519320338,
+      "median": 0.6814556086854059
+    },
+    "ins_auc_Grad-CAM": {
+      "mean": 0.7381771794648508,
+      "sd": 0.22409971312018523,
+      "median": 0.8157592561019927
+    },
+    "ins_auc_Random": {
+      "mean": 0.34061638315556647,
+      "sd": 0.35022274372807516,
+      "median": 0.1451078485618809
+    },
+    "concentration_lrp_ratio_of_means": 1.3045924288665893,
+    "concentration_gradcam_ratio_of_means": 1.1210184329316775
+  },
+  "incorrect": {
+    "n": 143,
+    "rrs_head_lrp": {
+      "mean": 0.8676633238792419,
+      "sd": 0.056544505059719086,
+      "median": 0.8736302852630615
+    },
+    "rrs_head_gradcam": {
+      "mean": 0.7094842791557312,
+      "sd": 0.12975026667118073,
+      "median": 0.6997690200805664
+    },
+    "head_area_frac": {
+      "mean": 0.6629111680729983,
+      "sd": 0.09757464811554481,
+      "median": 0.6396484375
+    },
+    "concentration_lrp": {
+      "mean": 1.3311277326613968,
+      "sd": 0.17551211219220691,
+      "median": 1.3508919205456724
+    },
+    "concentration_gradcam": {
+      "mean": 1.076062643986782,
+      "sd": 0.17866377555294144,
+      "median": 1.043576332185228
+    },
+    "spearman_lrp_gradcam": {
+      "mean": 0.40443033939024303,
+      "sd": 0.15257771328227854,
+      "median": 0.4004582633930579
+    },
+    "iou_top10_lrp_gradcam": {
+      "mean": 0.193700748525218,
+      "sd": 0.12373772887515211,
+      "median": 0.17647058823529413
+    },
+    "lrp_conservation_ratio": {
+      "mean": 0.12282633879920547,
+      "sd": 0.04786186598240178,
+      "median": 0.1256107140672077
+    },
+    "lrp_frac_positive": {
+      "mean": 0.722239737744098,
+      "sd": 0.11367074071433295,
+      "median": 0.7129424810409546
+    },
+    "gradcam_frac_negative_cells": {
+      "mean": 0.2298772596083321,
+      "sd": 0.11634880082942715,
+      "median": 0.2142857164144516
+    },
+    "del_auc_LRP": {
+      "mean": 0.31855132881467685,
+      "sd": 0.2514488388478196,
+      "median": 0.2388675067340955
+    },
+    "del_auc_Grad-CAM": {
+      "mean": 0.31217709254480974,
+      "sd": 0.22356843626634407,
+      "median": 0.24918968475195677
+    },
+    "del_auc_Random": {
+      "mean": 0.4371140966413101,
+      "sd": 0.36501493771898524,
+      "median": 0.21415391181980506
+    },
+    "ins_auc_LRP": {
+      "mean": 0.6959686295150728,
+      "sd": 0.2944876250720729,
+      "median": 0.8312459290027618
+    },
+    "ins_auc_Grad-CAM": {
+      "mean": 0.7982919484342051,
+      "sd": 0.19600224823392604,
+      "median": 0.8744764480055596
+    },
+    "ins_auc_Random": {
+      "mean": 0.43387756356714285,
+      "sd": 0.3704191401219333,
+      "median": 0.2082119356467845
+    },
+    "concentration_lrp_ratio_of_means": 1.3088681646463025,
+    "concentration_gradcam_ratio_of_means": 1.0702554328932414
+  },
+  "paired_tests": {
+    "del_LRP_vs_Grad-CAM": {
+      "mean_diff_images": 0.004761662213913193,
+      "wilcoxon_p_images_n394": 0.0861593657667868,
+      "n_groups": 306,
+      "mean_diff_groups": 0.006239346206808598,
+      "ci95_groups": [
+        -0.013703067239901352,
+        0.026651716947406864
+      ],
+      "wilcoxon_p_groups": 0.12371415496361761
+    },
+    "del_LRP_vs_Random": {
+      "mean_diff_images": -0.08600014887639043,
+      "wilcoxon_p_images_n394": 1.3133940834687247e-21,
+      "n_groups": 306,
+      "mean_diff_groups": -0.08590062836541161,
+      "ci95_groups": [
+        -0.10784956529349723,
+        -0.06596431093401275
+      ],
+      "wilcoxon_p_groups": 5.0474143664666885e-18
+    },
+    "del_Grad-CAM_vs_Random": {
+      "mean_diff_images": -0.09076181109030362,
+      "wilcoxon_p_images_n394": 1.6905752714768636e-06,
+      "n_groups": 306,
+      "mean_diff_groups": -0.09213997457222023,
+      "ci95_groups": [
+        -0.12516744189997697,
+        -0.057416082341984476
+      ],
+      "wilcoxon_p_groups": 5.540104023228339e-06
+    },
+    "ins_LRP_vs_Grad-CAM": {
+      "mean_diff_images": -0.10080174144898262,
+      "wilcoxon_p_images_n394": 1.142554396472122e-20,
+      "n_groups": 306,
+      "mean_diff_groups": -0.09646900242409431,
+      "ci95_groups": [
+        -0.11700858224611513,
+        -0.0760184767218844
+      ],
+      "wilcoxon_p_groups": 1.9059175814415682e-14
+    },
+    "ins_LRP_vs_Random": {
+      "mean_diff_images": 0.2847287583216272,
+      "wilcoxon_p_images_n394": 4.937251643673793e-51,
+      "n_groups": 306,
+      "mean_diff_groups": 0.29027799544030247,
+      "ci95_groups": [
+        0.2566393264503091,
+        0.32394833247905314
+      ],
+      "wilcoxon_p_groups": 2.301670143359736e-40
+    },
+    "ins_Grad-CAM_vs_Random": {
+      "mean_diff_images": 0.38553049977060977,
+      "wilcoxon_p_images_n394": 1.3591312371742934e-46,
+      "n_groups": 306,
+      "mean_diff_groups": 0.3867469978643967,
+      "ci95_groups": [
+        0.3455432785201777,
+        0.4269143808056152
+      ],
+      "wilcoxon_p_groups": 9.610967052061786e-36
+    }
+  },
+  "per_class_rrs": {
+    "rrs_head_lrp": {
+      "glioma_tumor": 0.8533263206481934,
+      "meningioma_tumor": 0.8563762307167053,
+      "no_tumor": 0.8885540962219238,
+      "pituitary_tumor": 0.925570547580719
+    },
+    "rrs_head_gradcam": {
+      "glioma_tumor": 0.7352549433708191,
+      "meningioma_tumor": 0.6681711077690125,
+      "no_tumor": 0.7327141165733337,
+      "pituitary_tumor": 0.987186849117279
+    },
+    "head_area_frac": {
+      "glioma_tumor": 0.646382381077431,
+      "meningioma_tumor": 0.663840314351547,
+      "no_tumor": 0.6426697380060895,
+      "pituitary_tumor": 0.7909694047166739
+    },
+    "spearman_lrp_gradcam": {
+      "glioma_tumor": 0.38779658612326906,
+      "meningioma_tumor": 0.45754898044744086,
+      "no_tumor": 0.32957371990352036,
+      "pituitary_tumor": 0.30740180311723847
+    },
+    "del_auc_LRP": {
+      "glioma_tumor": 0.05602588504902387,
+      "meningioma_tumor": 0.20602257747977834,
+      "no_tumor": 0.6065012178788199,
+      "pituitary_tumor": 0.0634691417305104
+    },
+    "del_auc_Grad-CAM": {
+      "glioma_tumor": 0.09489418337552939,
+      "meningioma_tumor": 0.31098703466193095,
+      "no_tumor": 0.4419032486947233,
+      "pituitary_tumor": 0.055416335711577724
+    },
+    "del_auc_Random": {
+      "glioma_tumor": 0.09118212948207999,
+      "meningioma_tumor": 0.1729254000054551,
+      "no_tumor": 0.8912851707084035,
+      "pituitary_tumor": 0.09134757563480347
+    },
+    "ins_auc_LRP": {
+      "glioma_tumor": 0.37251237824107397,
+      "meningioma_tumor": 0.7193788312735597,
+      "no_tumor": 0.8881930873074482,
+      "pituitary_tumor": 0.27131555631811477
+    },
+    "ins_auc_Grad-CAM": {
+      "glioma_tumor": 0.5378524484464515,
+      "meningioma_tumor": 0.873290606880704,
+      "no_tumor": 0.8415125916540928,
+      "pituitary_tumor": 0.4926946541658209
+    },
+    "ins_auc_Random": {
+      "glioma_tumor": 0.09774579243990063,
+      "meningioma_tumor": 0.1642975616492977,
+      "no_tumor": 0.8973240317817265,
+      "pituitary_tumor": 0.08847208254596087
+    }
+  },
+  "n_pred_per_class": {
+    "meningioma_tumor": 155,
+    "no_tumor": 124,
+    "glioma_tumor": 68,
+    "pituitary_tumor": 47
+  }
+}

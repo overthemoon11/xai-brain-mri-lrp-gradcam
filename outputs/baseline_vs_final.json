@@ -1,0 +1,56 @@
+[
+  {
+    "test_idx": 14,
+    "model": "Baseline (raw input)",
+    "label": "glioma_tumor",
+    "pred": "no_tumor",
+    "p": 0.78940386,
+    "lrp_pos_inside_head": 0.8881440162658691,
+    "gradcam_inside_head": 0.6679631471633911
+  },
+  {
+    "test_idx": 14,
+    "model": "Final (preprocessed input)",
+    "label": "glioma_tumor",
+    "pred": "glioma_tumor",
+    "p": 0.99999976,
+    "lrp_pos_inside_head": 0.8868154883384705,
+    "gradcam_inside_head": 0.7210058569908142
+  },
+  {
+    "test_idx": 174,
+    "model": "Baseline (raw input)",
+    "label": "meningioma_tumor",
+    "pred": "no_tumor",
+    "p": 0.7720514,
+    "lrp_pos_inside_head": 0.9267439842224121,
+    "gradcam_inside_head": 0.7527866363525391
+  },
+  {
+    "test_idx": 174,
+    "model": "Final (preprocessed input)",
+    "label": "meningioma_tumor",
+    "pred": "meningioma_tumor",
+    "p": 0.99998343,
+    "lrp_pos_inside_head": 0.8730883002281189,
+    "gradcam_inside_head": 0.6003258228302002
+  },
+  {
+    "test_idx": 344,
+    "model": "Baseline (raw input)",
+    "label": "pituitary_tumor",
+    "pred": "no_tumor",
+    "p": 0.63980126,
+    "lrp_pos_inside_head": 0.8077178001403809,
+    "gradcam_inside_head": 0.8078761696815491
+  },
+  {
+    "test_idx": 344,
+    "model": "Final (preprocessed input)",
+    "label": "pituitary_tumor",
+    "pred": "pituitary_tumor",
+    "p": 0.99516255,
+    "lrp_pos_inside_head": 0.8880432844161987,
+    "gradcam_inside_head": 0.9844483733177185
+  }
+]

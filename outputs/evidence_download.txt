@@ -1,0 +1,17 @@
+# captured 2026-11-29 23:17  (Windows 11, Git 2.44.0.windows.1)
+$ git clone https://github.com/SartajBhuvaji/Brain-Tumor-Classification-DataSet.git dataset_download/Brain-Tumor-Classification-DataSet
+$ git -C dataset_download/Brain-Tumor-Classification-DataSet remote get-url origin
+  https://github.com/SartajBhuvaji/Brain-Tumor-Classification-DataSet.git
+$ git log -1 --format='%H  %ad  %s'
+  3ea9f4eae54c67e5bddbf6f7a73582967a5f5f79  2020-05-24 21:47:52 +0530  First Commit
+$ local path: D:\UM\Master\XAI\Assignment\XAI_assignment_2\dataset_download\Brain-Tumor-Classification-DataSet
+  Training/
+    glioma_tumor         826 .jpg files    20.4 MB   e.g. gg (1).jpg
+    meningioma_tumor     822 .jpg files    20.3 MB   e.g. m (10).jpg
+    no_tumor             395 .jpg files    11.6 MB   e.g. 1.jpg
+    pituitary_tumor      827 .jpg files    27.5 MB   e.g. p (1).jpg
+  Testing/
+    glioma_tumor         100 .jpg files     3.1 MB   e.g. image(1).jpg
+    meningioma_tumor     115 .jpg files     2.8 MB   e.g. image(1).jpg
+    no_tumor             105 .jpg files     1.5 MB   e.g. image(1).jpg
+    pituitary_tumor       74 .jpg files     6.0 MB   e.g. image(1).jpg

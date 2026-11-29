@@ -1,0 +1,6 @@
+case,test_idx,file,label,pred,p_pred,p_label,entropy,p_glioma_tumor,p_meningioma_tumor,p_no_tumor,p_pituitary_tumor,reason
+A,134,testing/meningioma_tumor/image(27).jpg,meningioma_tumor,meningioma_tumor,0.8890763,0.8890763,0.41490695,0.0005934553,0.8890763,0.082077175,0.028253188,Correct tumour prediction with median confidence (typical correct case)
+B,87,testing/glioma_tumor/image(88).jpg,glioma_tumor,no_tumor,0.99999726,2.7234012e-06,3.828351e-05,2.7234012e-06,2.77396e-08,0.99999726,8.751124e-09,False negative: tumour label predicted as 'no tumour' with the highest confidence
+C,260,testing/no_tumor/image(46).jpg,no_tumor,glioma_tumor,0.99999654,2.1206174e-06,4.8179118e-05,0.99999654,1.149566e-06,2.1206174e-06,7.933654e-08,False positive: 'no tumour' label predicted as a tumour with the highest confidence
+D,39,testing/glioma_tumor/image(44).jpg,glioma_tumor,meningioma_tumor,0.9992792,3.3345932e-05,0.0061313324,3.3345932e-05,0.9992792,0.00067545165,1.2018705e-05,"Most frequent tumour-type confusion (Glioma -> Meningioma), highest confidence"
+E,221,testing/no_tumor/image(104).jpg,no_tumor,no_tumor,0.99996626,0.99996626,0.00038142098,3.3706416e-05,2.6603834e-08,0.99996626,6.280406e-09,Correct 'no tumour' prediction with median confidence

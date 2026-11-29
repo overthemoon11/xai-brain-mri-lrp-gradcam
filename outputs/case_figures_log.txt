@@ -1,0 +1,6 @@
+  case  test_idx                                    file             label              pred    p_pred   p_label
+0    A       134  testing/meningioma_tumor/image(27).jpg  meningioma_tumor  meningioma_tumor  0.889076  0.889076
+1    B        87      testing/glioma_tumor/image(88).jpg      glioma_tumor          no_tumor  0.999997  0.000003
+2    C       260          testing/no_tumor/image(46).jpg          no_tumor      glioma_tumor  0.999997  0.000002
+3    D        39      testing/glioma_tumor/image(44).jpg      glioma_tumor  meningioma_tumor  0.999279  0.000033
+4    E       221         testing/no_tumor/image(104).jpg          no_tumor          no_tumor  0.999966  0.999966

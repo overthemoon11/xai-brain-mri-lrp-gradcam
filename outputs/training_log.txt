@@ -1,0 +1,15 @@
+device: cuda:0 NVIDIA GeForce RTX 3050 Laptop GPU
+train/val sizes: 2167 383
+epoch  1 | train loss 0.8726 acc 0.6364 | val loss 0.4102 acc 0.8486 | 146s  <- saved
+epoch  2 | train loss 0.4598 acc 0.8348 | val loss 0.3599 acc 0.8695 | 234s  <- saved
+epoch  3 | train loss 0.3396 acc 0.8809 | val loss 0.2623 acc 0.8956 | 328s  <- saved
+epoch  4 | train loss 0.2611 acc 0.8962 | val loss 0.2283 acc 0.9112 | 420s  <- saved
+epoch  5 | train loss 0.2139 acc 0.9192 | val loss 0.1915 acc 0.9295 | 513s  <- saved
+epoch  6 | train loss 0.1775 acc 0.9359 | val loss 0.1757 acc 0.9347 | 607s  <- saved
+epoch  7 | train loss 0.1162 acc 0.9608 | val loss 0.1504 acc 0.9426 | 701s  <- saved
+epoch  8 | train loss 0.0975 acc 0.9599 | val loss 0.1928 acc 0.9243 | 794s
+epoch  9 | train loss 0.0731 acc 0.9760 | val loss 0.1147 acc 0.9582 | 891s  <- saved
+epoch 10 | train loss 0.0662 acc 0.9797 | val loss 0.1412 acc 0.9399 | 986s
+epoch 11 | train loss 0.0558 acc 0.9815 | val loss 0.1363 acc 0.9426 | 1081s
+epoch 12 | train loss 0.0460 acc 0.9838 | val loss 0.0902 acc 0.9687 | 1180s  <- saved
+best val acc 0.9687 (loss 0.0902); total 1181s

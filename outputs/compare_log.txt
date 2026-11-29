@@ -1,0 +1,10 @@
+   test_idx                       model             label              pred         p  lrp_pos_inside_head  gradcam_inside_head
+0        14        Baseline (raw input)      glioma_tumor          no_tumor  0.789404             0.888144             0.667963
+1        14  Final (preprocessed input)      glioma_tumor      glioma_tumor  1.000000             0.886815             0.721006
+2       174        Baseline (raw input)  meningioma_tumor          no_tumor  0.772051             0.926744             0.752787
+3       174  Final (preprocessed input)  meningioma_tumor  meningioma_tumor  0.999983             0.873088             0.600326
+4       344        Baseline (raw input)   pituitary_tumor          no_tumor  0.639801             0.807718             0.807876
+5       344  Final (preprocessed input)   pituitary_tumor   pituitary_tumor  0.995163             0.888043             0.984448
+                        model   n  lrp_inside_head_mean  gradcam_inside_head_mean
+0        Baseline (raw input)  79              0.855114                  0.750130
+1  Final (preprocessed input)  79              0.874167                  0.733331

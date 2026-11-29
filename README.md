@@ -24,7 +24,9 @@ Copy the `Training` and `Testing` folders of the dataset (commit 3ea9f4e) to
 
 ## Code
 
-Run the scripts from this folder in this order. Results are written to `outputs/`.
+Run the scripts from this folder in this order. Results are written to `outputs/`, which already
+contains the results of the run reported in the assignment: metrics, predictions, logs and figures.
+Model checkpoints, `.npy` arrays and raw relevance maps are not included because of their size.
 
 | Script | Purpose |
 |---|---|

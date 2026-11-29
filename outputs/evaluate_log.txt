@@ -1,0 +1,107 @@
+{
+  "checkpoint_epoch": 12,
+  "val_acc_at_selection": 0.9686684073107049,
+  "val_accuracy_recomputed": 0.9686684073107049,
+  "n_val": 383,
+  "n_test": 394,
+  "accuracy": 0.6370558375634517,
+  "balanced_accuracy": 0.6286672542107324,
+  "macro_f1": 0.6456381787018944,
+  "weighted_f1": 0.6411060573507198,
+  "confusion_matrix_rows_true_cols_pred": [
+    [
+      55,
+      23,
+      22,
+      0
+    ],
+    [
+      9,
+      84,
+      20,
+      2
+    ],
+    [
+      4,
+      28,
+      70,
+      3
+    ],
+    [
+      0,
+      20,
+      12,
+      42
+    ]
+  ],
+  "ece_10_bins": 0.27268009553403416,
+  "mean_confidence": 0.9003673791885376,
+  "mean_conf_correct": 0.9280149936676025,
+  "mean_conf_incorrect": 0.8518390655517578,
+  "mean_entropy_correct": 0.18444441258907318,
+  "mean_entropy_incorrect": 0.3754191994667053,
+  "incorrect_with_conf_ge_0.9": 75,
+  "n_incorrect": 143,
+  "binary_tumour_vs_no_tumour": {
+    "TP": 235,
+    "FN": 54,
+    "TN": 70,
+    "FP": 35,
+    "sensitivity": 0.8131487889273357,
+    "specificity": 0.6666666666666666,
+    "ppv": 0.8703703703703703,
+    "npv": 0.5645161290322581
+  },
+  "dedup_one_per_group": {
+    "n": 306,
+    "accuracy": 0.6470588235294118,
+    "balanced_accuracy": 0.6376458916900094,
+    "macro_f1": 0.6539342487900284,
+    "sensitivity": 0.8008849557522124,
+    "specificity": 0.675
+  },
+  "bootstrap_ci_95_cluster": {
+    "accuracy": [
+      0.5742991119621652,
+      0.6964307924662402
+    ],
+    "balanced_accuracy": [
+      0.5610595690155867,
+      0.6946326031010964
+    ],
+    "macro_f1": [
+      0.5753032600440204,
+      0.7071667193815409
+    ],
+    "sensitivity": [
+      0.75,
+      0.8671382189239332
+    ],
+    "specificity": [
+      0.540522602248266,
+      0.7804994192799071
+    ]
+  },
+  "temperature_scaling": {
+    "T": 1.2456610624955982,
+    "ece_before": 0.27268009553403416,
+    "ece_after": 0.2536123230826431,
+    "nll_before": 1.9122501611709595,
+    "nll_after": 1.5916415452957153,
+    "val_nll_before": 0.09023037552833557,
+    "val_nll_after": 0.08676773309707642,
+    "mean_conf_after": 0.875009298324585
+  }
+}
+                  precision    recall  f1-score   support
+
+    glioma_tumor      0.809     0.550     0.655       100
+meningioma_tumor      0.542     0.730     0.622       115
+        no_tumor      0.565     0.667     0.611       105
+ pituitary_tumor      0.894     0.568     0.694        74
+
+        accuracy                          0.637       394
+       macro avg      0.702     0.629     0.646       394
+    weighted avg      0.682     0.637     0.641       394
+
+ECE: 0.27268009553403416

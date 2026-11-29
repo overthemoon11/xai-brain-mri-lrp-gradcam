@@ -1,0 +1,54 @@
+{
+  "raw": {
+    "features": [
+      "width",
+      "height",
+      "aspect",
+      "square",
+      "mean",
+      "std",
+      "black",
+      "head_area",
+      "head_mean"
+    ],
+    "train_cv_accuracy_mean": 0.6901960784313725,
+    "train_cv_accuracy_sd": 0.007123883186111762,
+    "test_accuracy": 0.3223350253807107,
+    "n_train": 2550,
+    "n_test": 394,
+    "feature_importance": {
+      "black": 0.22,
+      "std": 0.168,
+      "head_area": 0.164,
+      "mean": 0.156,
+      "head_mean": 0.142,
+      "width": 0.059,
+      "height": 0.055,
+      "square": 0.027,
+      "aspect": 0.009
+    },
+    "chance_majority_train": 0.31450980392156863
+  },
+  "preprocessed": {
+    "features": [
+      "mean",
+      "std",
+      "black",
+      "head_area",
+      "head_mean"
+    ],
+    "train_cv_accuracy_mean": 0.5627450980392157,
+    "train_cv_accuracy_sd": 0.01364119774974594,
+    "test_accuracy": 0.4086294416243655,
+    "n_train": 2550,
+    "n_test": 394,
+    "feature_importance": {
+      "head_area": 0.225,
+      "black": 0.208,
+      "std": 0.203,
+      "mean": 0.185,
+      "head_mean": 0.179
+    },
+    "chance_majority_train": 0.31450980392156863
+  }
+}

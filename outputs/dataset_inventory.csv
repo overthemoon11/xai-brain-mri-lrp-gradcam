@@ -1,0 +1,6 @@
+label,training,testing,total
+glioma_tumor,826,100,926
+meningioma_tumor,822,115,937
+no_tumor,395,105,500
+pituitary_tumor,827,74,901
+Total,2870,394,3264

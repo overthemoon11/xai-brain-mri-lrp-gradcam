@@ -1,0 +1,15 @@
+{
+  "features": "fc7 (4096-d, after ReLU) of the final checkpoint",
+  "train_vs_val_control": {
+    "auc_mean": 0.5132295268183393,
+    "auc_sd": 0.019721996854317685,
+    "n_a": 2167,
+    "n_b": 383
+  },
+  "train_vs_test": {
+    "auc_mean": 0.9597267473472778,
+    "auc_sd": 0.011753290743962324,
+    "n_a": 2167,
+    "n_b": 394
+  }
+}

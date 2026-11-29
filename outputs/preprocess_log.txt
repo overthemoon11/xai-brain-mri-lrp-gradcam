@@ -1,0 +1,2 @@
+training 2870 images -> D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri_preprocessed\training
+testing 394 images -> D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri_preprocessed\testing

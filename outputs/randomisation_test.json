@@ -1,0 +1,26 @@
+[
+  {
+    "variant": "classifier_randomised",
+    "n_images": 50,
+    "lrp_spearman_mean": 0.5581637274980278,
+    "lrp_spearman_sd": 0.10492444541983033,
+    "gradcam_spearman_mean": 0.019228044612037108,
+    "gradcam_spearman_sd": 0.2437402660087836
+  },
+  {
+    "variant": "conv5_and_classifier_randomised",
+    "n_images": 50,
+    "lrp_spearman_mean": 0.4556609423933572,
+    "lrp_spearman_sd": 0.10859875969147043,
+    "gradcam_spearman_mean": 0.035415499735931694,
+    "gradcam_spearman_sd": 0.17337036743275433
+  },
+  {
+    "variant": "all_layers_randomised",
+    "n_images": 50,
+    "lrp_spearman_mean": 0.10577666568384482,
+    "lrp_spearman_sd": 0.13361356121742665,
+    "gradcam_spearman_mean": 0.007738109780117915,
+    "gradcam_spearman_sd": 0.18804309951931308
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "features": "fc7 (4096-d, after ReLU) of the final checkpoint",
+  "classifier": "StandardScaler + LogisticRegression(C=0.01, L2, max_iter=3000)",
+  "cv": "5-fold StratifiedGroupKFold (shuffle, seed 42), ROC-AUC; test duplicates grouped",
+  "train_vs_val_control": {
+    "auc_mean": 0.5266114863190975,
+    "auc_sd": 0.02690148970000826,
+    "n_a": 2167,
+    "n_b": 383,
+    "n_groups_b": 383
+  },
+  "train_vs_test": {
+    "auc_mean": 0.9342456126726372,
+    "auc_sd": 0.019378984397359272,
+    "n_a": 2167,
+    "n_b": 394,
+    "n_groups_b": 306
+  }
+}

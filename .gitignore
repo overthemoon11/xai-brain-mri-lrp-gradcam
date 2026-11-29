@@ -23,7 +23,6 @@ a2_code_figures.py
 a2_evidence.py
 run_all_A2.ps1
 README_A2.md
-outputs/
 00_data_exploration.py
 01_interpretable_models.py
 02_lime.py

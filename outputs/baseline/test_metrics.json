@@ -1,0 +1,121 @@
+{
+  "checkpoint_epoch": 12,
+  "val_acc_at_selection": 0.9608355091383812,
+  "val_accuracy_recomputed": 0.9608355091383812,
+  "n_val": 383,
+  "n_test": 394,
+  "accuracy": 0.4619289340101523,
+  "balanced_accuracy": 0.46510869565217394,
+  "macro_f1": 0.4664544208141928,
+  "weighted_f1": 0.4560009404145765,
+  "per_class": {
+    "glioma_tumor": {
+      "precision": 0.8518518518518519,
+      "recall": 0.23,
+      "f1-score": 0.36220472440944884,
+      "support": 100.0
+    },
+    "meningioma_tumor": {
+      "precision": 0.6440677966101694,
+      "recall": 0.33043478260869563,
+      "f1-score": 0.4367816091954023,
+      "support": 115.0
+    },
+    "no_tumor": {
+      "precision": 0.3230769230769231,
+      "recall": 0.8,
+      "f1-score": 0.4602739726027397,
+      "support": 105.0
+    },
+    "pituitary_tumor": {
+      "precision": 0.7708333333333334,
+      "recall": 0.5,
+      "f1-score": 0.6065573770491803,
+      "support": 74.0
+    }
+  },
+  "confusion_matrix_rows_true_cols_pred": [
+    [
+      23,
+      3,
+      70,
+      4
+    ],
+    [
+      0,
+      38,
+      74,
+      3
+    ],
+    [
+      4,
+      13,
+      84,
+      4
+    ],
+    [
+      0,
+      5,
+      32,
+      37
+    ]
+  ],
+  "ece_10_bins": 0.43894258489463533,
+  "mean_confidence": 0.8995764255523682,
+  "mean_conf_correct": 0.9269347786903381,
+  "mean_conf_incorrect": 0.8760893940925598,
+  "mean_entropy_correct": 0.18721207976341248,
+  "mean_entropy_incorrect": 0.2988852262496948,
+  "incorrect_with_conf_ge_0.9": 137,
+  "n_incorrect": 212,
+  "binary_tumour_vs_no_tumour": {
+    "TP": 113,
+    "FN": 176,
+    "TN": 84,
+    "FP": 21,
+    "sensitivity": 0.39100346020761245,
+    "specificity": 0.8,
+    "ppv": 0.8432835820895522,
+    "npv": 0.3230769230769231
+  },
+  "dedup_one_per_group": {
+    "n": 306,
+    "accuracy": 0.46078431372549017,
+    "balanced_accuracy": 0.49451252723311545,
+    "macro_f1": 0.48368191639031255,
+    "sensitivity": 0.37168141592920356,
+    "specificity": 0.825
+  },
+  "bootstrap_ci_95_cluster": {
+    "accuracy": [
+      0.4,
+      0.5261878114171534
+    ],
+    "balanced_accuracy": [
+      0.40330366438420845,
+      0.5290638280232726
+    ],
+    "macro_f1": [
+      0.39592657171053225,
+      0.5289271910264611
+    ],
+    "sensitivity": [
+      0.3205035971223022,
+      0.4618055555555556
+    ],
+    "specificity": [
+      0.6880733944954128,
+      0.9010989010989011
+    ]
+  },
+  "temperature_scaling": {
+    "T": 1.2539953735104479,
+    "ece_before": 0.43894258489463533,
+    "ece_after": 0.41284648529466633,
+    "nll_before": 3.2494723796844482,
+    "nll_after": 2.6480095386505127,
+    "val_nll_before": 0.11065700650215149,
+    "val_nll_after": 0.10614985972642899,
+    "mean_conf_after": 0.8747753500938416
+  }
+}

@@ -1,0 +1,32 @@
+$ cd D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series
+$ tree data/brain_mri (class folders, image counts)
+  data/brain_mri/training/
+      glioma_tumor         826
+      meningioma_tumor     822
+      no_tumor             395
+      pituitary_tumor      827
+  data/brain_mri/testing/
+      glioma_tumor         100
+      meningioma_tumor     115
+      no_tumor             105
+      pituitary_tumor       74
+
+$ python -c "exec(first two cells of 05_lrp.py)"
+  # imports + '# %% Load data' cell: original paths, test path corrected to TEST_ROOT
+  True
+  TRAIN_ROOT = data/brain_mri/training | TEST_ROOT = data/brain_mri/testing
+  len(train_dataset) = 2870 | len(test_dataset) = 394
+  train class_to_idx = {'glioma_tumor': 0, 'meningioma_tumor': 1, 'no_tumor': 2, 'pituitary_tumor': 3}
+  test  class_to_idx = {'glioma_tumor': 0, 'meningioma_tumor': 1, 'no_tumor': 2, 'pituitary_tumor': 3}
+  mappings identical: True
+
+$ python a2_dataset_check.py   (excerpt)
+  unreadable files: 0
+  [md5] redundant copies within training: 74; within testing: 56; groups spanning train+test: 64; groups with conflicting labels: 0
+  [dhash] redundant copies within training: 70; within testing: 42; groups spanning train+test: 212; groups with conflicting labels: 0
+  Training images excluded (exact match to a test image): 83
+  Training images excluded (exact OR near match to a test image, dHash <= 2 bits): 251
+  Final split sizes: train = 2167  val = 383  test = 394
+  train per class: {'glioma_tumor': 682, 'meningioma_tumor': 602, 'no_tumor': 207, 'pituitary_tumor': 676}
+  val   per class: {'glioma_tumor': 120, 'meningioma_tumor': 106, 'no_tumor': 37, 'pituitary_tumor': 120}
+  test  per class: {'glioma_tumor': 100, 'meningioma_tumor': 115, 'no_tumor': 105, 'pituitary_tumor': 74}

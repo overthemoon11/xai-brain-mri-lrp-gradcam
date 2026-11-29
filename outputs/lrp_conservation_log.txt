@@ -1,0 +1,3 @@
+composite input 0.134 after eps layers (17) 0.15 after classifier (31) 0.972
+no_bias input 0.18 after eps layers (17) 0.18 after classifier (31) 1.0
+lrp0_no_bias_no_eps input 0.984 after eps layers (17) 0.997 after classifier (31) 1.0

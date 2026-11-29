@@ -1,0 +1,14 @@
+[
+  {
+    "model": "Baseline (raw input)",
+    "n": 79,
+    "lrp_inside_head_mean": 0.8551139235496521,
+    "gradcam_inside_head_mean": 0.7501298785209656
+  },
+  {
+    "model": "Final (preprocessed input)",
+    "n": 79,
+    "lrp_inside_head_mean": 0.8741674423217773,
+    "gradcam_inside_head_mean": 0.7333306074142456
+  }
+]

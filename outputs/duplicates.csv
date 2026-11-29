@@ -1,0 +1,1100 @@
+kind,group,split,label,path
+md5,e0899a5f9770,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (104).jpg
+md5,e0899a5f9770,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (86).jpg
+md5,298899fe10bc,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (126).jpg
+md5,298899fe10bc,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (2).jpg
+md5,7298253b1745,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (162).jpg
+md5,7298253b1745,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (184).jpg
+md5,8af18ac38203,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (271).jpg
+md5,8af18ac38203,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (272).jpg
+md5,3e39539f2792,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (289).jpg
+md5,3e39539f2792,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (294).jpg
+md5,4075e16d1196,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (335).jpg
+md5,4075e16d1196,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (336).jpg
+md5,61388b0e333f,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (629).jpg
+md5,61388b0e333f,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (649).jpg
+md5,4cef6bb560c7,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (762).jpg
+md5,4cef6bb560c7,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (763).jpg
+md5,b0481c04cf82,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m (182).jpg
+md5,b0481c04cf82,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m (183).jpg
+md5,ab525628d008,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(100).jpg
+md5,ab525628d008,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(200).jpg
+md5,af3a4cf5d54b,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(101).jpg
+md5,af3a4cf5d54b,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(134).jpg
+md5,af3a4cf5d54b,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(98).jpg
+md5,a501e6ea3748,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(15).jpg
+md5,a501e6ea3748,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(16).jpg
+md5,333ca2712715,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(170).jpg
+md5,333ca2712715,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(172).jpg
+md5,3cb1d6594ea1,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(2).jpg
+md5,3cb1d6594ea1,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(202).jpg
+md5,832c3e0243e8,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m3 (164).jpg
+md5,832c3e0243e8,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m3 (165).jpg
+md5,5474914546a6,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\6.jpg
+md5,5474914546a6,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (31).jpg
+md5,f4b4f54022e5,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (13).jpg
+md5,f4b4f54022e5,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (14).jpg
+md5,f4b4f54022e5,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (26).jpg
+md5,e0e9fee7b1fe,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (15).jpg
+md5,e0e9fee7b1fe,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (16).jpg
+md5,93d4bba38c02,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(1).jpg
+md5,93d4bba38c02,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(48).jpg
+md5,93d4bba38c02,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(25).jpg
+md5,93d4bba38c02,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(73).jpg
+md5,822450ec762d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(10).jpg
+md5,822450ec762d,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(35).jpg
+md5,b9504d1f8462,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(101).jpg
+md5,b9504d1f8462,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(106).jpg
+md5,6142acdc1f1b,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(102).jpg
+md5,6142acdc1f1b,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(107).jpg
+md5,208670d4d74e,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(103).jpg
+md5,208670d4d74e,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(108).jpg
+md5,ddc6fd51d45c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(105).jpg
+md5,ddc6fd51d45c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(110).jpg
+md5,db91bc187f17,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(11).jpg
+md5,db91bc187f17,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(36).jpg
+md5,570a2e1a8b1c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(12).jpg
+md5,570a2e1a8b1c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(54).jpg
+md5,570a2e1a8b1c,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(37).jpg
+md5,570a2e1a8b1c,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(79).jpg
+md5,33545775c68d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(127).jpg
+md5,33545775c68d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(200).jpg
+md5,300e1604b650,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(13).jpg
+md5,300e1604b650,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(38).jpg
+md5,25faac854458,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(138).jpg
+md5,25faac854458,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(181).jpg
+md5,04ad12436c5b,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(14).jpg
+md5,04ad12436c5b,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(39).jpg
+md5,bbe4e3817fcf,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(142).jpg
+md5,bbe4e3817fcf,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(155).jpg
+md5,bbe4e3817fcf,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(157).jpg
+md5,24e83deaaae9,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(143).jpg
+md5,24e83deaaae9,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(156).jpg
+md5,24e83deaaae9,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(73).jpg
+md5,24e83deaaae9,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(76).jpg
+md5,1f23dacaac22,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(144).jpg
+md5,1f23dacaac22,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(149).jpg
+md5,1f23dacaac22,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(160).jpg
+md5,d966ed9f01d9,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(145).jpg
+md5,d966ed9f01d9,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(148).jpg
+md5,1829d716613d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(146).jpg
+md5,1829d716613d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(150).jpg
+md5,1829d716613d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(72).jpg
+md5,1829d716613d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(75).jpg
+md5,833431d3c05d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(15).jpg
+md5,833431d3c05d,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(40).jpg
+md5,665bf16ea148,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(153).jpg
+md5,665bf16ea148,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(161).jpg
+md5,60e765179ae2,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(158).jpg
+md5,60e765179ae2,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(77).jpg
+md5,fc6ff0af19a8,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(16).jpg
+md5,fc6ff0af19a8,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(27).jpg
+md5,fc6ff0af19a8,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(41).jpg
+md5,fc6ff0af19a8,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(52).jpg
+md5,e450fb2bea94,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(164).jpg
+md5,e450fb2bea94,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(239).jpg
+md5,b6ce0a54d799,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(166).jpg
+md5,b6ce0a54d799,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(167).jpg
+md5,b6ce0a54d799,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(172).jpg
+md5,fe2231f523d6,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(168).jpg
+md5,fe2231f523d6,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(302).jpg
+md5,19e1c11270a5,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(169).jpg
+md5,19e1c11270a5,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(201).jpg
+md5,be5ba993f511,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(17).jpg
+md5,be5ba993f511,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(42).jpg
+md5,79ee916b7b70,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(171).jpg
+md5,79ee916b7b70,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(238).jpg
+md5,79ee916b7b70,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(292).jpg
+md5,79ee916b7b70,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(53).jpg
+md5,79ee916b7b70,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(78).jpg
+md5,7108f7b2a94c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(173).jpg
+md5,7108f7b2a94c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(186).jpg
+md5,7108f7b2a94c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(256).jpg
+md5,4a22015417b3,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(177).jpg
+md5,4a22015417b3,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(251).jpg
+md5,840b8071cc32,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(18).jpg
+md5,840b8071cc32,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(43).jpg
+md5,0d2b9aa3b0a8,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(19).jpg
+md5,0d2b9aa3b0a8,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(44).jpg
+md5,61d0aeacb576,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(195).jpg
+md5,61d0aeacb576,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(208).jpg
+md5,bd1222570069,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(2).jpg
+md5,bd1222570069,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(26).jpg
+md5,5562eae4e5eb,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(20).jpg
+md5,5562eae4e5eb,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(30).jpg
+md5,5562eae4e5eb,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(35).jpg
+md5,5562eae4e5eb,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(16).jpg
+md5,5562eae4e5eb,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(45).jpg
+md5,5562eae4e5eb,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(55).jpg
+md5,5562eae4e5eb,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(60).jpg
+md5,9eb9f2c929d9,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(204).jpg
+md5,9eb9f2c929d9,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(206).jpg
+md5,c767afc139c4,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(21).jpg
+md5,c767afc139c4,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(25).jpg
+md5,c767afc139c4,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(29).jpg
+md5,c767afc139c4,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(46).jpg
+md5,c767afc139c4,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(50).jpg
+md5,c767afc139c4,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(54).jpg
+md5,46bdd15e88da,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(211).jpg
+md5,46bdd15e88da,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(235).jpg
+md5,d5f0f355c306,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(212).jpg
+md5,d5f0f355c306,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(218).jpg
+md5,78c6f2102e0b,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(213).jpg
+md5,78c6f2102e0b,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(244).jpg
+md5,0cc82102690c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(215).jpg
+md5,0cc82102690c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(287).jpg
+md5,2b6b3b3e38f7,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(22).jpg
+md5,2b6b3b3e38f7,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(47).jpg
+md5,5cba73d93905,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(23).jpg
+md5,5cba73d93905,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(50).jpg
+md5,5cba73d93905,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(48).jpg
+md5,5cba73d93905,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(75).jpg
+md5,e0b9f49e9c57,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(24).jpg
+md5,e0b9f49e9c57,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(28).jpg
+md5,e0b9f49e9c57,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(42).jpg
+md5,e0b9f49e9c57,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(59).jpg
+md5,e0b9f49e9c57,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(15).jpg
+md5,e0b9f49e9c57,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(49).jpg
+md5,e0b9f49e9c57,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(53).jpg
+md5,e0b9f49e9c57,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(67).jpg
+md5,e0b9f49e9c57,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(84).jpg
+md5,d9c32d64bae1,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(246).jpg
+md5,d9c32d64bae1,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(306).jpg
+md5,46e6159f4313,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(249).jpg
+md5,46e6159f4313,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(253).jpg
+md5,e89ab6994c61,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(252).jpg
+md5,e89ab6994c61,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(279).jpg
+md5,68ebae69c42b,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(26).jpg
+md5,68ebae69c42b,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(51).jpg
+md5,0f4f52fdf26e,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(262).jpg
+md5,0f4f52fdf26e,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(97).jpg
+md5,c87dbb8684eb,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(264).jpg
+md5,c87dbb8684eb,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(98).jpg
+md5,63a03f84b2d4,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(266).jpg
+md5,63a03f84b2d4,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(100).jpg
+md5,f1277f9ee45d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(268).jpg
+md5,f1277f9ee45d,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(102).jpg
+md5,33c56e184f17,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(270).jpg
+md5,33c56e184f17,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(103).jpg
+md5,35be81f4e30b,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(272).jpg
+md5,35be81f4e30b,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(104).jpg
+md5,342b29d63e01,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(276).jpg
+md5,342b29d63e01,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(281).jpg
+md5,ab557cb36fe1,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(3).jpg
+md5,ab557cb36fe1,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(27).jpg
+md5,6adda2f647be,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(31).jpg
+md5,6adda2f647be,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(56).jpg
+md5,a9f96ef19692,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(32).jpg
+md5,a9f96ef19692,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(57).jpg
+md5,13fd32f4b20c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(325).jpg
+md5,13fd32f4b20c,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(99).jpg
+md5,6119e8d3172a,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(326).jpg
+md5,6119e8d3172a,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(101).jpg
+md5,ce33675bd11e,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(33).jpg
+md5,ce33675bd11e,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(58).jpg
+md5,8119d65eeb85,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(34).jpg
+md5,8119d65eeb85,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(59).jpg
+md5,389129c317bc,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(36).jpg
+md5,389129c317bc,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(46).jpg
+md5,389129c317bc,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(22).jpg
+md5,389129c317bc,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(61).jpg
+md5,389129c317bc,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(71).jpg
+md5,7d5bb24e96e3,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(37).jpg
+md5,7d5bb24e96e3,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(62).jpg
+md5,87adf2a726fb,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(38).jpg
+md5,87adf2a726fb,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(63).jpg
+md5,aa995991294e,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(39).jpg
+md5,aa995991294e,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(7).jpg
+md5,aa995991294e,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(32).jpg
+md5,aa995991294e,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(64).jpg
+md5,cedd18ecd919,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(4).jpg
+md5,cedd18ecd919,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(28).jpg
+md5,e7e6c4c4d3f3,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(40).jpg
+md5,e7e6c4c4d3f3,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(65).jpg
+md5,b3985de17782,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(41).jpg
+md5,b3985de17782,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(56).jpg
+md5,b3985de17782,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(8).jpg
+md5,b3985de17782,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(10).jpg
+md5,b3985de17782,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(33).jpg
+md5,b3985de17782,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(66).jpg
+md5,b3985de17782,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(81).jpg
+md5,77d84ba95eac,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(43).jpg
+md5,77d84ba95eac,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(31).jpg
+md5,77d84ba95eac,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(68).jpg
+md5,5a2b03cf1973,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(44).jpg
+md5,5a2b03cf1973,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(21).jpg
+md5,5a2b03cf1973,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(69).jpg
+md5,4ceee6f7d03d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(45).jpg
+md5,4ceee6f7d03d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image.jpg
+md5,4ceee6f7d03d,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(24).jpg
+md5,4ceee6f7d03d,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(70).jpg
+md5,78a16b2244a7,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(47).jpg
+md5,78a16b2244a7,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(72).jpg
+md5,1387112a2ca5,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(49).jpg
+md5,1387112a2ca5,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(74).jpg
+md5,8fe49fdfd19a,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(5).jpg
+md5,8fe49fdfd19a,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(29).jpg
+md5,cc712e0106aa,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(51).jpg
+md5,cc712e0106aa,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(76).jpg
+md5,c03743fd4552,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(52).jpg
+md5,c03743fd4552,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(77).jpg
+md5,46187030cd69,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(55).jpg
+md5,46187030cd69,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(80).jpg
+md5,46187030cd69,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(9).jpg
+md5,c921d7f6620c,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(57).jpg
+md5,c921d7f6620c,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(82).jpg
+md5,855c4050a3a9,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(58).jpg
+md5,855c4050a3a9,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(83).jpg
+md5,df7e8a0bf663,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(6).jpg
+md5,df7e8a0bf663,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(30).jpg
+md5,eabe8f8848da,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(60).jpg
+md5,eabe8f8848da,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(11).jpg
+md5,eabe8f8848da,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(85).jpg
+md5,e97938b59008,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(61).jpg
+md5,e97938b59008,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(86).jpg
+md5,9c856845544d,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(62).jpg
+md5,9c856845544d,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(87).jpg
+md5,1f8e24f187a6,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(63).jpg
+md5,1f8e24f187a6,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(88).jpg
+md5,16ae0ed310da,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(64).jpg
+md5,16ae0ed310da,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(89).jpg
+md5,7269784311c0,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(65).jpg
+md5,7269784311c0,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(90).jpg
+md5,f464a61c4db5,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(66).jpg
+md5,f464a61c4db5,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(91).jpg
+md5,7b87a432aa0f,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(67).jpg
+md5,7b87a432aa0f,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(92).jpg
+md5,dfaa0b739de6,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(68).jpg
+md5,dfaa0b739de6,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(93).jpg
+md5,6540b075d220,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(69).jpg
+md5,6540b075d220,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(94).jpg
+md5,26c0900bf911,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(70).jpg
+md5,26c0900bf911,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(95).jpg
+md5,4bb4e2786778,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(71).jpg
+md5,4bb4e2786778,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(96).jpg
+md5,eef725fec0cd,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(9).jpg
+md5,eef725fec0cd,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(34).jpg
+md5,99e0890275f7,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (140).jpg
+md5,99e0890275f7,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (240).jpg
+md5,b612aa0d7020,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (196).jpg
+md5,b612aa0d7020,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (197).jpg
+md5,7aace426ed99,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (242).jpg
+md5,7aace426ed99,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (243).jpg
+md5,9ac2bb858e51,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (251).jpg
+md5,9ac2bb858e51,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (252).jpg
+md5,690f2c41084c,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (302).jpg
+md5,690f2c41084c,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (303).jpg
+md5,15cf7ebeefbb,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (388).jpg
+md5,15cf7ebeefbb,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (389).jpg
+md5,406052e058bc,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (407).jpg
+md5,406052e058bc,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (408).jpg
+md5,a28c0aaf1e5e,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (565).jpg
+md5,a28c0aaf1e5e,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (566).jpg
+md5,a28c0aaf1e5e,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (567).jpg
+md5,a28c0aaf1e5e,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (568).jpg
+md5,05c3caea567f,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (578).jpg
+md5,05c3caea567f,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (579).jpg
+md5,05c3caea567f,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (580).jpg
+md5,669562a698a0,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (737).jpg
+md5,669562a698a0,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (738).jpg
+md5,684f3a8c6a38,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (741).jpg
+md5,684f3a8c6a38,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (742).jpg
+md5,667db113b895,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (751).jpg
+md5,667db113b895,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (752).jpg
+md5,584ca4664acb,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (780).jpg
+md5,584ca4664acb,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (781).jpg
+md5,3326fd02a76c,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (825).jpg
+md5,3326fd02a76c,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (826).jpg
+md5,aad6ada8842d,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(1).jpg
+md5,aad6ada8842d,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image.jpg
+md5,845ff201c07a,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(11).jpg
+md5,845ff201c07a,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(12).jpg
+md5,845ff201c07a,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(90).jpg
+md5,557074c0f221,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(21).jpg
+md5,557074c0f221,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(95).jpg
+md5,4dc9e3b56a99,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(26).jpg
+md5,4dc9e3b56a99,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(97).jpg
+md5,ed5bb419a8e8,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(28).jpg
+md5,ed5bb419a8e8,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(29).jpg
+md5,ed5bb419a8e8,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(79).jpg
+md5,716882598588,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(3).jpg
+md5,716882598588,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(6).jpg
+md5,ee6e22476c4f,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(30).jpg
+md5,ee6e22476c4f,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(84).jpg
+md5,34d3fec0def3,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(31).jpg
+md5,34d3fec0def3,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(46).jpg
+md5,7aec05f6498b,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(50).jpg
+md5,7aec05f6498b,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(55).jpg
+md5,caab58595881,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(64).jpg
+md5,caab58595881,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(65).jpg
+md5,f998e6cf91b2,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(70).jpg
+md5,f998e6cf91b2,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(71).jpg
+md5,270039de9ae7,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(77).jpg
+md5,270039de9ae7,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(80).jpg
+md5,252314e70476,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(93).jpg
+md5,252314e70476,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(94).jpg
+md5,cfe978f4870c,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(98).jpg
+md5,cfe978f4870c,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(99).jpg
+md5,698ac9e37977,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(118).jpg
+md5,698ac9e37977,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(24).jpg
+md5,784114ee4888,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(60).jpg
+md5,784114ee4888,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(62).jpg
+md5,5f60bd5d9e49,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(1).jpg
+md5,5f60bd5d9e49,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(2).jpg
+md5,5f60bd5d9e49,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(3).jpg
+md5,01d9c4f0c4a8,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(19).jpg
+md5,01d9c4f0c4a8,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(20).jpg
+md5,01d9c4f0c4a8,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(21).jpg
+md5,18e321d09b98,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(22).jpg
+md5,18e321d09b98,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(23).jpg
+md5,1e71144f7671,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(27).jpg
+md5,1e71144f7671,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(28).jpg
+md5,37d9b2e8f325,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(35).jpg
+md5,37d9b2e8f325,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(36).jpg
+md5,37d9b2e8f325,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(37).jpg
+md5,37f42c6a8b37,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(38).jpg
+md5,37f42c6a8b37,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(51).jpg
+md5,37f42c6a8b37,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(52).jpg
+md5,72767d52cc2a,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(41).jpg
+md5,72767d52cc2a,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(42).jpg
+md5,72767d52cc2a,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(43).jpg
+md5,6c9fee8d2f73,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(44).jpg
+md5,6c9fee8d2f73,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(45).jpg
+md5,6c9fee8d2f73,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(46).jpg
+md5,b7f875bedfac,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(47).jpg
+md5,b7f875bedfac,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(48).jpg
+md5,b7f875bedfac,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(49).jpg
+md5,16f8ae9d22c7,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(5).jpg
+md5,16f8ae9d22c7,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(6).jpg
+md5,45e8c308a42e,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(53).jpg
+md5,45e8c308a42e,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(54).jpg
+md5,45e8c308a42e,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(55).jpg
+md5,37467cc9d034,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(56).jpg
+md5,37467cc9d034,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(57).jpg
+md5,4e5a8e1b13dc,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(60).jpg
+md5,4e5a8e1b13dc,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(61).jpg
+md5,ca3ad7e6cd48,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(63).jpg
+md5,ca3ad7e6cd48,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(64).jpg
+md5,00748c6aaa5c,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(65).jpg
+md5,00748c6aaa5c,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(66).jpg
+md5,3665fdf79547,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(67).jpg
+md5,3665fdf79547,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(68).jpg
+md5,58e47a3e12d0,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(69).jpg
+md5,58e47a3e12d0,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(70).jpg
+md5,5ecd815d2e03,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(7).jpg
+md5,5ecd815d2e03,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(8).jpg
+md5,51e083128ee3,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(76).jpg
+md5,51e083128ee3,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(77).jpg
+md5,51e083128ee3,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(78).jpg
+md5,b6276f725b9a,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(81).jpg
+md5,b6276f725b9a,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(82).jpg
+md5,0140560cc9a9,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(85).jpg
+md5,0140560cc9a9,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(86).jpg
+md5,0140560cc9a9,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image.jpg
+md5,008c98403b05,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(87).jpg
+md5,008c98403b05,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(88).jpg
+md5,dcd64c030193,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(89).jpg
+md5,dcd64c030193,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(90).jpg
+md5,dcd64c030193,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(91).jpg
+md5,e3ba2a330b92,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(92).jpg
+md5,e3ba2a330b92,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(93).jpg
+md5,e3ba2a330b92,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(96).jpg
+md5,e3ba2a330b92,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(97).jpg
+md5,680022005ea0,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(94).jpg
+md5,680022005ea0,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(95).jpg
+dhash,000000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (104).jpg
+dhash,000000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (86).jpg
+dhash,001000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (12).jpg
+dhash,001000000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(76).jpg
+dhash,010000010100,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (126).jpg
+dhash,010000010100,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (2).jpg
+dhash,000000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (162).jpg
+dhash,000000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (184).jpg
+dhash,100000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (271).jpg
+dhash,100000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (272).jpg
+dhash,110011110000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (289).jpg
+dhash,110011110000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (294).jpg
+dhash,100000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (335).jpg
+dhash,100000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (336).jpg
+dhash,000000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (369).jpg
+dhash,000000000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(64).jpg
+dhash,000000000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(65).jpg
+dhash,100000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (444).jpg
+dhash,100000000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(59).jpg
+dhash,100000100000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (447).jpg
+dhash,100000100000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(60).jpg
+dhash,000010000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (589).jpg
+dhash,000010000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(66).jpg
+dhash,001000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (624).jpg
+dhash,001000000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(67).jpg
+dhash,001000100000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (629).jpg
+dhash,001000100000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (649).jpg
+dhash,100000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (651).jpg
+dhash,100000000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(61).jpg
+dhash,100000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (652).jpg
+dhash,100000000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(62).jpg
+dhash,010010000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (7).jpg
+dhash,010010000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(74).jpg
+dhash,100001110000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (707).jpg
+dhash,100001110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(63).jpg
+dhash,110000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (762).jpg
+dhash,110000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (763).jpg
+dhash,100011110000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (772).jpg
+dhash,100011110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(68).jpg
+dhash,110001110000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (774).jpg
+dhash,110001110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(69).jpg
+dhash,100011110000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (775).jpg
+dhash,100011110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(70).jpg
+dhash,100011110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(71).jpg
+dhash,100000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (797).jpg
+dhash,100000000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(72).jpg
+dhash,110000000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (805).jpg
+dhash,110000000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(73).jpg
+dhash,001001000000,training,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\glioma_tumor\gg (9).jpg
+dhash,001001000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(75).jpg
+dhash,011010100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m (182).jpg
+dhash,011010100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m (183).jpg
+dhash,010100110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(10).jpg
+dhash,010100110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(100).jpg
+dhash,011001110100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(100).jpg
+dhash,011001110100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(200).jpg
+dhash,011001110100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(90).jpg
+dhash,001011101000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(101).jpg
+dhash,001011101000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(134).jpg
+dhash,001011101000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(98).jpg
+dhash,001011101000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(118).jpg
+dhash,001011101000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(24).jpg
+dhash,011111011000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(103).jpg
+dhash,011111011000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(120).jpg
+dhash,001111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(104).jpg
+dhash,001111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(121).jpg
+dhash,001111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(107).jpg
+dhash,001111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(124).jpg
+dhash,000001111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(108).jpg
+dhash,000001111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(125).jpg
+dhash,000111100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(109).jpg
+dhash,000111100000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image.jpg
+dhash,000101101000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(111).jpg
+dhash,000101101000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(2).jpg
+dhash,000011100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(112).jpg
+dhash,000011100000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(3).jpg
+dhash,000010110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(113).jpg
+dhash,000010110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(4).jpg
+dhash,000111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(114).jpg
+dhash,000111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(3).jpg
+dhash,000111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m3 (145).jpg
+dhash,000111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(106).jpg
+dhash,000111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(126).jpg
+dhash,000111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(93).jpg
+dhash,111101100011,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(116).jpg
+dhash,111101100011,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(6).jpg
+dhash,000111111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(117).jpg
+dhash,000111111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(7).jpg
+dhash,000100110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(118).jpg
+dhash,000100110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(8).jpg
+dhash,001110000001,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(119).jpg
+dhash,001110000001,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(9).jpg
+dhash,000001110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(12).jpg
+dhash,000001110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(102).jpg
+dhash,011111010100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(120).jpg
+dhash,011111010100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(10).jpg
+dhash,111111001100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(121).jpg
+dhash,111111001100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(11).jpg
+dhash,000000110010,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(122).jpg
+dhash,000000110010,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(12).jpg
+dhash,101000110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(123).jpg
+dhash,101000110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(13).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(124).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(14).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(125).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(15).jpg
+dhash,111100110011,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(126).jpg
+dhash,111100110011,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(16).jpg
+dhash,000011100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(127).jpg
+dhash,000011100000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(17).jpg
+dhash,000111110100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(128).jpg
+dhash,000111110100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(18).jpg
+dhash,011001110100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(129).jpg
+dhash,011001110100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(19).jpg
+dhash,000111111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(130).jpg
+dhash,000111111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(20).jpg
+dhash,000111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(131).jpg
+dhash,000111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(21).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(132).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(22).jpg
+dhash,010010111110,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(133).jpg
+dhash,010010111110,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(23).jpg
+dhash,000000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(135).jpg
+dhash,000000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(25).jpg
+dhash,000000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(137).jpg
+dhash,000000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(27).jpg
+dhash,000000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(138).jpg
+dhash,000000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(28).jpg
+dhash,101111111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(139).jpg
+dhash,101111111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(29).jpg
+dhash,100111111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(140).jpg
+dhash,100111111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(30).jpg
+dhash,011111011000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(141).jpg
+dhash,011111011000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(31).jpg
+dhash,000111100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(142).jpg
+dhash,000111100000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(32).jpg
+dhash,000011111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(143).jpg
+dhash,000011111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(33).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(144).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(34).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(145).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(35).jpg
+dhash,000000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(146).jpg
+dhash,000000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(36).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(147).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(37).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(148).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(38).jpg
+dhash,000111111100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(149).jpg
+dhash,000111111100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(39).jpg
+dhash,001000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(15).jpg
+dhash,001000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(16).jpg
+dhash,000111101000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(150).jpg
+dhash,000111101000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(40).jpg
+dhash,001111100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(151).jpg
+dhash,001111100000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(41).jpg
+dhash,111111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(152).jpg
+dhash,111111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(42).jpg
+dhash,001001100001,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(153).jpg
+dhash,001001100001,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(43).jpg
+dhash,000000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(154).jpg
+dhash,000000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(44).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(155).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(45).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(156).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(46).jpg
+dhash,000111111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(157).jpg
+dhash,000111111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(47).jpg
+dhash,111011111110,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(158).jpg
+dhash,111011111110,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(48).jpg
+dhash,001001111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(159).jpg
+dhash,001001111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(49).jpg
+dhash,100101111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(160).jpg
+dhash,100101111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(50).jpg
+dhash,000111100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(162).jpg
+dhash,000111100000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(52).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(163).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(53).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(165).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(55).jpg
+dhash,000111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(166).jpg
+dhash,000111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(56).jpg
+dhash,000111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(167).jpg
+dhash,000111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(57).jpg
+dhash,000011101000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(168).jpg
+dhash,000011101000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(58).jpg
+dhash,111001100001,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(169).jpg
+dhash,111001100001,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(59).jpg
+dhash,001110010011,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(170).jpg
+dhash,001110010011,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(172).jpg
+dhash,001110010011,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(60).jpg
+dhash,001110010011,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(62).jpg
+dhash,001110000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(171).jpg
+dhash,001110000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(61).jpg
+dhash,011111100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(173).jpg
+dhash,011111100000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(63).jpg
+dhash,000001011100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(174).jpg
+dhash,000001011100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(64).jpg
+dhash,000111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(175).jpg
+dhash,000111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(65).jpg
+dhash,000111101000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(176).jpg
+dhash,000111101000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(66).jpg
+dhash,000000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(177).jpg
+dhash,000000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(67).jpg
+dhash,000011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(178).jpg
+dhash,000011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(68).jpg
+dhash,011011110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(179).jpg
+dhash,011011110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(69).jpg
+dhash,000000100100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(180).jpg
+dhash,000000100100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(70).jpg
+dhash,000000001010,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(181).jpg
+dhash,000000001010,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(71).jpg
+dhash,111001100011,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(182).jpg
+dhash,111001100011,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(72).jpg
+dhash,011100001110,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(183).jpg
+dhash,011100001110,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(73).jpg
+dhash,000111100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(184).jpg
+dhash,000111100000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(74).jpg
+dhash,001111000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(185).jpg
+dhash,001111000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(75).jpg
+dhash,011001111100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(186).jpg
+dhash,011001111100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(76).jpg
+dhash,101111001100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(187).jpg
+dhash,101111001100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(77).jpg
+dhash,001111001100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(189).jpg
+dhash,001111001100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(79).jpg
+dhash,000000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(190).jpg
+dhash,000000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(80).jpg
+dhash,010000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(191).jpg
+dhash,010000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(81).jpg
+dhash,100011101000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(192).jpg
+dhash,100011101000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(82).jpg
+dhash,011111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(193).jpg
+dhash,011111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(83).jpg
+dhash,001110110011,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(194).jpg
+dhash,001110110011,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(84).jpg
+dhash,011110001011,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(195).jpg
+dhash,011110001011,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(85).jpg
+dhash,000011111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(196).jpg
+dhash,000011111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(86).jpg
+dhash,000111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(197).jpg
+dhash,000111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(87).jpg
+dhash,000000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(198).jpg
+dhash,000000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(88).jpg
+dhash,000000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(199).jpg
+dhash,000000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(89).jpg
+dhash,000001110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(2).jpg
+dhash,000001110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(202).jpg
+dhash,000001110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(92).jpg
+dhash,001111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(201).jpg
+dhash,001111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(91).jpg
+dhash,001111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(4).jpg
+dhash,001111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(94).jpg
+dhash,011010010000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(5).jpg
+dhash,011010010000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(95).jpg
+dhash,101001110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(6).jpg
+dhash,101001110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(96).jpg
+dhash,101111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(7).jpg
+dhash,101111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(97).jpg
+dhash,000011100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(8).jpg
+dhash,000011100000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(98).jpg
+dhash,000011100000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(9).jpg
+dhash,000011100000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(99).jpg
+dhash,000000000000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(90).jpg
+dhash,000000000000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(107).jpg
+dhash,000111101100,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(92).jpg
+dhash,000111101100,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(109).jpg
+dhash,100111111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(95).jpg
+dhash,100111111000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(112).jpg
+dhash,001111110000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m1(96).jpg
+dhash,001111110000,testing,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\meningioma_tumor\image(113).jpg
+dhash,000101111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m3 (164).jpg
+dhash,000101111000,training,meningioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\meningioma_tumor\m3 (165).jpg
+dhash,000001111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\6.jpg
+dhash,000001111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (31).jpg
+dhash,000011100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (13).jpg
+dhash,000011100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (14).jpg
+dhash,000011100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (26).jpg
+dhash,000011100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(246).jpg
+dhash,000011100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(306).jpg
+dhash,110000110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (15).jpg
+dhash,110000110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (16).jpg
+dhash,100000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (41).jpg
+dhash,100000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image.jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (42).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(1).jpg
+dhash,000000100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (43).jpg
+dhash,000000100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(2).jpg
+dhash,001111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (44).jpg
+dhash,001111100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(3).jpg
+dhash,000111111100,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (45).jpg
+dhash,000111111100,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(4).jpg
+dhash,000001110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (46).jpg
+dhash,000001110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(5).jpg
+dhash,000000100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (47).jpg
+dhash,000000100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(6).jpg
+dhash,000000110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (48).jpg
+dhash,000000110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(7).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (49).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(8).jpg
+dhash,000000110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (50).jpg
+dhash,000000110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(55).jpg
+dhash,000000110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(80).jpg
+dhash,000000110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(9).jpg
+dhash,001000100100,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (51).jpg
+dhash,001000100100,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(41).jpg
+dhash,001000100100,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(56).jpg
+dhash,001000100100,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(8).jpg
+dhash,001000100100,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(10).jpg
+dhash,001000100100,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(33).jpg
+dhash,001000100100,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(66).jpg
+dhash,001000100100,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(81).jpg
+dhash,100000100010,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (52).jpg
+dhash,100000100010,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(60).jpg
+dhash,100000100010,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(11).jpg
+dhash,100000100010,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(85).jpg
+dhash,001111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (53).jpg
+dhash,001111110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(12).jpg
+dhash,001111010110,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (54).jpg
+dhash,001111010110,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(13).jpg
+dhash,001111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (55).jpg
+dhash,001111100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(14).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (56).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(24).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(28).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(42).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(59).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(15).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(49).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(53).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(67).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(84).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (57).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(20).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(30).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(35).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(16).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(45).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(55).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(60).jpg
+dhash,000000011110,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (58).jpg
+dhash,000000011110,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(17).jpg
+dhash,000111111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (59).jpg
+dhash,000111111000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(18).jpg
+dhash,010000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (60).jpg
+dhash,010000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(19).jpg
+dhash,110111101000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (61).jpg
+dhash,110111101000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(20).jpg
+dhash,011100000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (62).jpg
+dhash,011100000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(44).jpg
+dhash,011100000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(21).jpg
+dhash,011100000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(69).jpg
+dhash,001010110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (63).jpg
+dhash,001010110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(36).jpg
+dhash,001010110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(46).jpg
+dhash,001010110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(22).jpg
+dhash,001010110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(61).jpg
+dhash,001010110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(71).jpg
+dhash,000001110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image (64).jpg
+dhash,000001110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(23).jpg
+dhash,000010000110,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(1).jpg
+dhash,000010000110,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(48).jpg
+dhash,000010000110,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(25).jpg
+dhash,000010000110,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(73).jpg
+dhash,000011110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(10).jpg
+dhash,000011110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(35).jpg
+dhash,100001111010,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(101).jpg
+dhash,100001111010,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(106).jpg
+dhash,000000111100,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(102).jpg
+dhash,000000111100,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(107).jpg
+dhash,001111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(103).jpg
+dhash,001111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(108).jpg
+dhash,111110010000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(105).jpg
+dhash,111110010000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(110).jpg
+dhash,001111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(11).jpg
+dhash,001111100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(36).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(12).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(54).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(37).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(79).jpg
+dhash,000011111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(127).jpg
+dhash,000011111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(200).jpg
+dhash,000001111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(13).jpg
+dhash,000001111000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(38).jpg
+dhash,011000001010,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(138).jpg
+dhash,011000001010,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(181).jpg
+dhash,000000100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(14).jpg
+dhash,000000100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(39).jpg
+dhash,000011111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(142).jpg
+dhash,000011111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(155).jpg
+dhash,000011111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(157).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(143).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(156).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(73).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(76).jpg
+dhash,000000111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(144).jpg
+dhash,000000111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(149).jpg
+dhash,000000111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(160).jpg
+dhash,000001111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(145).jpg
+dhash,000001111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(148).jpg
+dhash,001111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(146).jpg
+dhash,001111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(150).jpg
+dhash,001111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(72).jpg
+dhash,001111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(75).jpg
+dhash,001111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(15).jpg
+dhash,001111100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(40).jpg
+dhash,000011110110,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(153).jpg
+dhash,000011110110,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(161).jpg
+dhash,000011111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(158).jpg
+dhash,000011111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(77).jpg
+dhash,000000110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(16).jpg
+dhash,000000110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(27).jpg
+dhash,000000110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(41).jpg
+dhash,000000110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(52).jpg
+dhash,000111111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(164).jpg
+dhash,000111111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(239).jpg
+dhash,000111111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(166).jpg
+dhash,000111111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(167).jpg
+dhash,000111111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(172).jpg
+dhash,000001110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(168).jpg
+dhash,000001110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(302).jpg
+dhash,000111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(169).jpg
+dhash,000111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(201).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(17).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(42).jpg
+dhash,000111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(171).jpg
+dhash,000111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(238).jpg
+dhash,000111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(292).jpg
+dhash,000111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(53).jpg
+dhash,000111110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(78).jpg
+dhash,010001000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(173).jpg
+dhash,010001000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(186).jpg
+dhash,010001000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(256).jpg
+dhash,000001110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(177).jpg
+dhash,000001110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(251).jpg
+dhash,000111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(18).jpg
+dhash,000111110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(43).jpg
+dhash,000011100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(19).jpg
+dhash,000011100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(44).jpg
+dhash,011110011011,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(195).jpg
+dhash,011110011011,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(208).jpg
+dhash,000001100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(2).jpg
+dhash,000001100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(26).jpg
+dhash,010010000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(204).jpg
+dhash,010010000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(206).jpg
+dhash,000100100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(21).jpg
+dhash,000100100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(25).jpg
+dhash,000100100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(29).jpg
+dhash,000100100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(46).jpg
+dhash,000100100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(50).jpg
+dhash,000100100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(54).jpg
+dhash,011111101000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(211).jpg
+dhash,011111101000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(235).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(212).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(218).jpg
+dhash,110000110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(213).jpg
+dhash,110000110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(244).jpg
+dhash,000011100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(215).jpg
+dhash,000011100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(287).jpg
+dhash,000000100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(22).jpg
+dhash,000000100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(47).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(23).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(50).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(48).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(75).jpg
+dhash,011111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(249).jpg
+dhash,011111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(253).jpg
+dhash,010001000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(252).jpg
+dhash,010001000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(279).jpg
+dhash,000011110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(26).jpg
+dhash,000011110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(51).jpg
+dhash,000001110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(262).jpg
+dhash,000001110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(97).jpg
+dhash,000001000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(264).jpg
+dhash,000001000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(98).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(266).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(100).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(268).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(102).jpg
+dhash,001011110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(270).jpg
+dhash,001011110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(103).jpg
+dhash,011001110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(272).jpg
+dhash,011001110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(104).jpg
+dhash,101111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(276).jpg
+dhash,101111100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(281).jpg
+dhash,111011111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(3).jpg
+dhash,111011111000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(27).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(31).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(56).jpg
+dhash,001111001000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(32).jpg
+dhash,001111001000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(57).jpg
+dhash,000001000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(325).jpg
+dhash,000001000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(99).jpg
+dhash,000010110100,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(326).jpg
+dhash,000010110100,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(101).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(33).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(58).jpg
+dhash,000111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(34).jpg
+dhash,000111110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(59).jpg
+dhash,011110001100,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(37).jpg
+dhash,011110001100,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(62).jpg
+dhash,000000100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(38).jpg
+dhash,000000100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(63).jpg
+dhash,000011110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(39).jpg
+dhash,000011110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(7).jpg
+dhash,000011110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(32).jpg
+dhash,000011110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(64).jpg
+dhash,111110100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(4).jpg
+dhash,111110100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(28).jpg
+dhash,001111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(40).jpg
+dhash,001111110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(65).jpg
+dhash,001000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(43).jpg
+dhash,001000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(31).jpg
+dhash,001000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(68).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(45).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image.jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(24).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(70).jpg
+dhash,110111101000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(47).jpg
+dhash,110111101000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(72).jpg
+dhash,000001100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(49).jpg
+dhash,000001100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(74).jpg
+dhash,000000100000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(5).jpg
+dhash,000000100000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(29).jpg
+dhash,001111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(51).jpg
+dhash,001111110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(76).jpg
+dhash,110111111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(52).jpg
+dhash,110111111000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(77).jpg
+dhash,101111101000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(57).jpg
+dhash,101111101000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(82).jpg
+dhash,000001110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(58).jpg
+dhash,000001110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(83).jpg
+dhash,000000110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(6).jpg
+dhash,000000110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(30).jpg
+dhash,000011111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(61).jpg
+dhash,000011111000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(86).jpg
+dhash,100111110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(62).jpg
+dhash,100111110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(87).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(63).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(88).jpg
+dhash,011111000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(64).jpg
+dhash,011111000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(89).jpg
+dhash,000111111000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(65).jpg
+dhash,000111111000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(90).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(66).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(91).jpg
+dhash,000000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(67).jpg
+dhash,000000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(92).jpg
+dhash,100011010101,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(68).jpg
+dhash,100011010101,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(93).jpg
+dhash,110001101000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(69).jpg
+dhash,110001101000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(94).jpg
+dhash,000011110000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(70).jpg
+dhash,000011110000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(95).jpg
+dhash,000110011000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(71).jpg
+dhash,000110011000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(96).jpg
+dhash,011000000000,training,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\no_tumor\image(9).jpg
+dhash,011000000000,testing,no_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\no_tumor\image(34).jpg
+dhash,011001101001,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (124).jpg
+dhash,011001101001,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(5).jpg
+dhash,011001101001,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(6).jpg
+dhash,010011001000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (126).jpg
+dhash,010011001000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(11).jpg
+dhash,001110011010,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (127).jpg
+dhash,001110011010,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(13).jpg
+dhash,110110100110,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (128).jpg
+dhash,110110100110,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(15).jpg
+dhash,000000000000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (130).jpg
+dhash,000000000000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(19).jpg
+dhash,000000000000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(20).jpg
+dhash,000000000000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(21).jpg
+dhash,000010110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (131).jpg
+dhash,000010110000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(22).jpg
+dhash,000010110000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(23).jpg
+dhash,000000000000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (134).jpg
+dhash,000000000000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(30).jpg
+dhash,001110110011,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (135).jpg
+dhash,001110110011,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(31).jpg
+dhash,110111001100,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (137).jpg
+dhash,110111001100,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(35).jpg
+dhash,110111001100,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(36).jpg
+dhash,110111001100,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(37).jpg
+dhash,011001000000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (138).jpg
+dhash,011001000000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(73).jpg
+dhash,000011111000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (140).jpg
+dhash,000011111000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (240).jpg
+dhash,000001111100,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (196).jpg
+dhash,000001111100,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (197).jpg
+dhash,000011110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (242).jpg
+dhash,000011110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (243).jpg
+dhash,000111100000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (251).jpg
+dhash,000111100000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (252).jpg
+dhash,000000111000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (302).jpg
+dhash,000000111000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (303).jpg
+dhash,100000110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (388).jpg
+dhash,100000110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (389).jpg
+dhash,000111110011,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (407).jpg
+dhash,000111110011,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (408).jpg
+dhash,010000010000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (564).jpg
+dhash,010000010000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(76).jpg
+dhash,010000010000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(77).jpg
+dhash,010000010000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(78).jpg
+dhash,000001110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (565).jpg
+dhash,000001110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (566).jpg
+dhash,000001110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (567).jpg
+dhash,000001110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (568).jpg
+dhash,110000110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (570).jpg
+dhash,110000110000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(85).jpg
+dhash,110000110000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(86).jpg
+dhash,110000110000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image.jpg
+dhash,000000111000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (578).jpg
+dhash,000000111000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (579).jpg
+dhash,000000111000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (580).jpg
+dhash,001000110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (737).jpg
+dhash,001000110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (738).jpg
+dhash,000011110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (741).jpg
+dhash,000011110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (742).jpg
+dhash,010000010000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (751).jpg
+dhash,010000010000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (752).jpg
+dhash,000011110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (780).jpg
+dhash,000011110000,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (781).jpg
+dhash,110011100100,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (825).jpg
+dhash,110011100100,training,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\training\pituitary_tumor\p (826).jpg
+dhash,000111111000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(1).jpg
+dhash,000111111000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image.jpg
+dhash,001111110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(11).jpg
+dhash,001111110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(12).jpg
+dhash,001111110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(90).jpg
+dhash,000111001000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(21).jpg
+dhash,000111001000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(95).jpg
+dhash,000001110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(26).jpg
+dhash,000001110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(97).jpg
+dhash,000111100000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(28).jpg
+dhash,000111100000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(29).jpg
+dhash,000111100000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(79).jpg
+dhash,100011110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(3).jpg
+dhash,100011110000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(6).jpg
+dhash,001111100000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(30).jpg
+dhash,001111100000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(84).jpg
+dhash,000011111000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(31).jpg
+dhash,000011111000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(46).jpg
+dhash,010011000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(50).jpg
+dhash,010011000000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(55).jpg
+dhash,001111101100,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(77).jpg
+dhash,001111101100,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(80).jpg
+dhash,000111111100,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(93).jpg
+dhash,000111111100,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(94).jpg
+dhash,101111011000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(98).jpg
+dhash,101111011000,testing,glioma_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\glioma_tumor\image(99).jpg
+dhash,000111111000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(1).jpg
+dhash,000111111000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(2).jpg
+dhash,000111111000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(3).jpg
+dhash,011001100011,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(27).jpg
+dhash,011001100011,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(28).jpg
+dhash,001111001000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(38).jpg
+dhash,001111001000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(51).jpg
+dhash,001111001000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(52).jpg
+dhash,011100001000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(41).jpg
+dhash,011100001000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(42).jpg
+dhash,011100001000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(43).jpg
+dhash,011111100100,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(44).jpg
+dhash,011111100100,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(45).jpg
+dhash,011111100100,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(46).jpg
+dhash,111001101000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(47).jpg
+dhash,111001101000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(48).jpg
+dhash,111001101000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(49).jpg
+dhash,011111100100,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(53).jpg
+dhash,011111100100,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(54).jpg
+dhash,011111100100,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(55).jpg
+dhash,110010110000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(56).jpg
+dhash,110010110000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(57).jpg
+dhash,011100001000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(60).jpg
+dhash,011100001000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(61).jpg
+dhash,011011110010,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(63).jpg
+dhash,011011110010,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(64).jpg
+dhash,011001110001,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(65).jpg
+dhash,011001110001,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(66).jpg
+dhash,000000000000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(67).jpg
+dhash,000000000000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(68).jpg
+dhash,011100001010,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(69).jpg
+dhash,011100001010,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(70).jpg
+dhash,001111100000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(7).jpg
+dhash,001111100000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(8).jpg
+dhash,110000000000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(81).jpg
+dhash,110000000000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(82).jpg
+dhash,110011110010,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(87).jpg
+dhash,110011110010,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(88).jpg
+dhash,100110110011,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(89).jpg
+dhash,100110110011,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(90).jpg
+dhash,100110110011,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(91).jpg
+dhash,011101001011,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(92).jpg
+dhash,011101001011,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(93).jpg
+dhash,011101001011,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(96).jpg
+dhash,011101001011,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(97).jpg
+dhash,010011110000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(94).jpg
+dhash,010011110000,testing,pituitary_tumor,D:\UM\Master\XAI\Assignment\XAI_assignment_2\xai-series\data\brain_mri\testing\pituitary_tumor\image(95).jpg
