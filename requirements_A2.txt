@@ -1,0 +1,16 @@
+# Python 3.11.15 (tested on Windows 11, NVIDIA RTX 3050 Laptop GPU 4 GB, CUDA 12.4)
+# Install torch/torchvision from the CUDA 12.4 index first:
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+# (CPU-only also works: pip install torch==2.6.0 torchvision==0.21.0; training is then very slow)
+torch==2.6.0
+torchvision==0.21.0
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+scikit-learn==1.9.1
+scikit-image==0.26.0
+matplotlib==3.11.2
+pillow==13.0.0
+captum==0.9.0
+python-docx==1.2.0
+lxml==6.1.3

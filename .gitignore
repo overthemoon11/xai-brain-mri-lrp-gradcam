@@ -1,0 +1,34 @@
+# Dataset images (download from the source repository, see README_A2.md)
+data/brain_mri/training/
+data/brain_mri/testing/
+data/brain_mri_preprocessed/
+
+# Large or regenerable outputs
+*.pt
+*.npy
+outputs/maps/
+
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+
+# Kept locally only (report building, run script, results, unrelated starter files)
+a2_build_report.py
+report_text.py
+report_tools.py
+a2_code_figures.py
+a2_evidence.py
+run_all_A2.ps1
+README_A2.md
+outputs/
+00_data_exploration.py
+01_interpretable_models.py
+02_lime.py
+03_shap.py
+04_counterfactuals.py
+utils.py
+data/README.md
+data/healthcare-dataset-stroke-data.csv
